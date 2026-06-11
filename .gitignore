@@ -1,0 +1,19 @@
+# ====== 敏感配置 ======
+.env
+.env.*
+
+# ====== Python 通用 ======
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ====== 虚拟环境 ======
+.venv/
+venv/
+env/
+
+# ====== IDE ======
+.idea/
+.vscode/
+.DS_Store
+.claude
